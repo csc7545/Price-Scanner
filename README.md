@@ -1,7 +1,5 @@
 # 🏷️ 최저가 바코드 스캐너 (Price Scanner)
 
-![Price Scanner Banner](/Users/unduck/.gemini/antigravity/brain/36b0229f-22ab-4efb-96d4-bf00b6b912f0/price_scanner_banner_1764212759280.png)
-
 **최저가 바코드 스캐너**는 오프라인 매장에서 상품의 바코드를 스캔하고, 가격을 기록하여 최저가를 비교할 수 있는 스마트한 유틸리티 앱입니다. Flutter와 최신 기술 스택을 활용하여 빠르고 안정적인 사용자 경험을 제공합니다.
 
 ---
